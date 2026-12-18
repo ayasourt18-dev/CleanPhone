@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F6FF"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CleanPhone"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#243B78"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nettoyage des fichiers temporaires"
+        android:textColor="#64748B"
+        android:textSize="15sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dernier nettoyage : aucun"
+        android:background="#E0E7FF"
+        android:textColor="#243B78"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="22dp"
+        android:layout_marginBottom="22dp"/>
+
+    <Button
+        android:id="@+id/btnClean"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Nettoyer"
+        android:textSize="17sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#405CDF"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="16dp"/>
+
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:text="Annuler"
+        android:textSize="17sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#FCE4E4"
+        android:textColor="#B42323"
+        app:cornerRadius="16dp"/>
+
+</LinearLayout>
